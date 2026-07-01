@@ -6,16 +6,19 @@ I work mostly in SQL, Python, Power BI, and Excel, with a focus on data quality,
 Featured projects
 🚦 UK Road Safety Dashboard — Power BI
 Interactive 3-page dashboard across 2M+ road accident records, built with DAX and Power Query. Found that rural roads carry double the fatality rate of urban roads despite lower traffic volumes.
-Power BI DAX Power Query
+Power BI | DAX | Power Query
+
 🏥 Hospital ER Analysis — SQL
 Root cause analysis across 9,216 records and 7 departments. Disproved the assumption that wait time drives patient satisfaction — the Renal department scored lowest despite the fastest average wait.
-SQL CTEs Window Functions
+SQL |CTEs | Window Functions
+
 ⚡ UK Energy Grid Analysis — Python
 EDA of 279,264 half-hourly electricity records (2009–2024). Automated the workflow from hours to under 20 minutes, surfacing a 15-year demand decline and rising renewable growth.
-Python Pandas Matplotlib
+Python | Pandas | Matplotlib
+
 🛒 Superstore Sales Analysis — Excel
 Interactive Excel dashboard across 9,994 orders analysing profitability, regional performance, and the real impact of discounting on margin.
-Excel PivotTables Power Query
+Excel | PivotTables | Power Query
 
 Tools I work with
 Languages & querying: SQL, Python (Pandas, NumPy, Matplotlib, Seaborn), VBA
